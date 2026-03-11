@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DevChino — Soporte técnico profesional. Tecnología sin estrés. Hardware, software, redes y ciberseguridad." />
+  <title>DevChino — Tecnología sin Estrés</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg-gradient" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════ -->
+<header class="navbar" role="banner">
+  <a href="/" class="nav-brand" aria-label="DevChino inicio">
+    <img src="assets/logo.png" alt="DevChino logo" class="nav-logo-img" />
+    <div class="nav-brand-text">
+      <span class="nav-brand-name">Dev<span>Chino</span></span>
+      <span class="nav-brand-tagline">Tecnología sin Estrés</span>
+    </div>
+  </a>
+
+  <nav class="nav-links" aria-label="Navegación principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#ticket">Soporte</a>
+    <a href="#faq">FAQ</a>
+    <a href="pages/contacto.html">Contacto</a>
+  </nav>
+
+  <div class="nav-right">
+    <div class="status-indicator">
+      <div class="status-dot online" aria-hidden="true"></div>
+      <span style="color:var(--accent3)">En línea</span>
+    </div>
+    <a href="#ticket" class="btn btn-primary" style="padding:0.55rem 1.25rem;font-size:0.82rem;">Abrir Ticket</a>
+  </div>
+
+  <button class="hamburger" aria-label="Menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav" aria-label="Menú móvil">
+  <a href="#servicios">Servicios</a>
+  <a href="#ticket">Soporte</a>
+  <a href="#faq">FAQ</a>
+  <a href="pages/contacto.html">Contacto</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════ -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-dot" aria-hidden="true"></div>
+      <span class="hero-eyebrow-text">Soporte Técnico Profesional</span>
+    </div>
+
+    <h1 class="hero-heading" id="hero-title">
+      Tecnología<br>
+      <span class="accent-word">sin estrés.</span><br>
+    </h1>
+
+    <p class="hero-sub">
+      Diagnóstico, reparación y mantenimiento de equipos, redes y sistemas.
+      Respuesta garantizada en menos de 4 horas. Soluciones reales, sin rodeos.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#ticket" class="btn btn-primary">⚡ Crear Ticket de Soporte</a>
+      <a href="#servicios" class="btn btn-ghost">Ver Servicios →</a>
+    </div>
+  </div>
+
+  <img src="assets/logo.png" alt="" class="hero-logo-display" aria-hidden="true" />
+</section>
+
+<!-- ═══════════════════════════════════════════
+     STATS BAR
+═══════════════════════════════════════════ -->
+<div class="stats-bar" role="region" aria-label="Estadísticas">
+  <div class="stat-cell">
+    <div class="stat-number"><span id="cnt-satisfaction">99</span><span class="accent">%</span></div>
+    <div class="stat-label">Clientes satisfechos</div>
+  </div>
+  <div class="stat-cell">
+    <div class="stat-number"><span class="accent">&lt;</span>4<span class="accent">h</span></div>
+    <div class="stat-label">Tiempo de respuesta</div>
+  </div>
+  <div class="stat-cell">
+    <div class="stat-number"><span id="cnt-tickets">15</span><span class="accent">k+</span></div>
+    <div class="stat-label">Tickets resueltos</div>
+  </div>
+  <div class="stat-cell">
+    <div class="stat-number">24<span class="accent">/7</span></div>
+    <div class="stat-label">Disponibilidad</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SERVICIOS
+═══════════════════════════════════════════ -->
+<div class="section-wrapper">
+<section class="section" id="servicios" aria-labelledby="services-title">
+  <div class="section-header fade-up">
+    <div class="section-meta">
+      <p class="section-tag">Nuestros Servicios</p>
+      <h2 class="section-title" id="services-title">Soluciones Técnicas</h2>
+    </div>
+    <div class="section-num" aria-hidden="true">01</div>
+  </div>
+
+  <div class="grid-3">
+
+    <article class="card fade-up" data-delay="0">
+      <div class="service-icon-box">🖥️<span class="service-code">S01</span></div>
+      <h3 class="service-title">Soporte Hardware</h3>
+      <p class="service-desc">Diagnóstico y reparación de equipos, laptops, servidores y periféricos. Instalación y actualización de componentes.</p>
+      <a href="#ticket" class="service-cta">Solicitar →</a>
+    </article>
+
+    <article class="card fade-up" data-delay="80">
+      <div class="service-icon-box">💾<span class="service-code">S02</span></div>
+      <h3 class="service-title">Soporte Software</h3>
+      <p class="service-desc">Instalación, configuración y solución de problemas en sistemas operativos, aplicaciones empresariales y software de productividad.</p>
+      <a href="#ticket" class="service-cta">Solicitar →</a>
+    </article>
+
+    <article class="card fade-up" data-delay="160">
+      <div class="service-icon-box">🌐<span class="service-code">S03</span></div>
+      <h3 class="service-title">Redes & Conectividad</h3>
+      <p class="service-desc">Configuración de redes LAN/WAN, VPN, WiFi empresarial y diagnóstico de problemas de conectividad e infraestructura.</p>
+      <a href="#ticket" class="service-cta">Solicitar →</a>
+    </article>
+
+    <article class="card fade-up" data-delay="240">
+      <div class="service-icon-box">🔒<span class="service-code">S04</span></div>
+      <h3 class="service-title">Ciberseguridad</h3>
+      <p class="service-desc">Protección contra malware y ransomware. Implementación de políticas de seguridad y capacitación al usuario final.</p>
+      <a href="#ticket" class="service-cta">Solicitar →</a>
+    </article>
+
+    <article class="card fade-up" data-delay="320">
+      <div class="service-icon-box">☁️<span class="service-code">S05</span></div>
+      <h3 class="service-title">Cloud & Servidores</h3>
+      <p class="service-desc">Administración de infraestructura en la nube (AWS, Azure, GCP), virtualización y gestión de servidores físicos y virtuales.</p>
+      <a href="#ticket" class="service-cta">Solicitar →</a>
+    </article>
+
+    <article class="card fade-up" data-delay="400">
+      <div class="service-icon-box">🔧<span class="service-code">S06</span></div>
+      <h3 class="service-title">Mantenimiento Preventivo</h3>
+      <p class="service-desc">Limpieza, actualización y optimización periódica. Monitoreo proactivo para prevenir fallas antes de que ocurran.</p>
+      <a href="#ticket" class="service-cta">Solicitar →</a>
+    </article>
+
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TICKET / CONTACTO
+═══════════════════════════════════════════ -->
+<div class="section-wrapper" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+<section class="section" id="ticket" aria-labelledby="ticket-title">
+  <div class="section-header fade-up">
+    <div class="section-meta">
+      <p class="section-tag">Abrir Ticket</p>
+      <h2 class="section-title" id="ticket-title">Solicitar Soporte</h2>
+    </div>
+    <div class="section-num" aria-hidden="true">02</div>
+  </div>
+
+  <div class="ticket-layout">
+
+    <!-- LEFT: Info -->
+    <div class="fade-up">
+      <h3 style="font-family:var(--font-head);font-weight:700;font-size:1.6rem;color:var(--text-bright);margin-bottom:0.75rem;line-height:1.25;">
+        ¿Necesitas ayuda<br>ahora mismo?
+      </h3>
+      <p style="font-size:0.9rem;color:var(--text);line-height:1.75;margin-bottom:2rem;">
+        Nuestro equipo de expertos está disponible las 24 horas para resolver cualquier incidente técnico que afecte tu operación.
+      </p>
+
+      <div style="display:flex;flex-direction:column;gap:0.75rem;">
+        <div class="contact-card">
+          <span class="contact-icon">📞</span>
+          <div>
+            <div class="contact-label">Línea directa</div>
+            <div class="contact-value">+52 800 DEV-CHINO</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <div class="contact-label">Email de soporte</div>
+            <div class="contact-value">hola@devchino.mx</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">💬</span>
+          <div>
+            <div class="contact-label">Chat en vivo</div>
+            <div class="contact-value">Disponible ahora — WhatsApp</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">🏙️</span>
+          <div>
+            <div class="contact-label">Soporte presencial</div>
+            <div class="contact-value">Chilpancingo, Guerrero · México</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <form class="ticket-form fade-up" id="ticketForm" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="f-name">Nombre completo</label>
+          <input type="text" id="f-name" placeholder="Juan García" required autocomplete="name" />
+        </div>
+        <div class="form-field">
+          <label for="f-email">Correo electrónico</label>
+          <input type="email" id="f-email" placeholder="juan@empresa.com" required autocomplete="email" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="f-company">Empresa (opcional)</label>
+          <input type="text" id="f-company" placeholder="Mi Empresa S.A." autocomplete="organization" />
+        </div>
+        <div class="form-field">
+          <label for="f-phone">Teléfono</label>
+          <input type="tel" id="f-phone" placeholder="+52 747 000 0000" autocomplete="tel" />
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="f-category">Categoría del problema</label>
+        <select id="f-category" required>
+          <option value="" disabled selected>Selecciona una categoría…</option>
+          <option>Hardware — Equipo no enciende</option>
+          <option>Hardware — Daño físico / pantalla rota</option>
+          <option>Software — Error del sistema operativo</option>
+          <option>Software — Instalación / actualización</option>
+          <option>Red — Sin conexión a internet</option>
+          <option>Red — Velocidad lenta / intermitencia</option>
+          <option>Seguridad — Virus / Malware / Ransomware</option>
+          <option>Seguridad — Acceso no autorizado</option>
+          <option>Cloud — Servidor caído</option>
+          <option>Mantenimiento preventivo</option>
+          <option>Otro problema</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label for="f-desc">Describe el problema</label>
+        <textarea id="f-desc" rows="5" placeholder="Describe detalladamente el problema, cuándo comenzó y qué pasos has intentado…" required></textarea>
+      </div>
+
+      <div class="form-footer">
+        <div class="priority-group">
+          <label>Prioridad</label>
+          <div class="priority-dots">
+            <div class="priority-dot low active" data-priority="baja"  title="Baja"></div>
+            <div class="priority-dot med"        data-priority="media" title="Media"></div>
+            <div class="priority-dot high"       data-priority="alta"  title="Alta / Crítica"></div>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar Ticket ⚡</button>
+      </div>
+    </form>
+
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     FAQ
+═══════════════════════════════════════════ -->
+<div class="section-wrapper">
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="section-header fade-up">
+    <div class="section-meta">
+      <p class="section-tag">Preguntas Frecuentes</p>
+      <h2 class="section-title" id="faq-title">¿Tienes dudas?</h2>
+    </div>
+    <div class="section-num" aria-hidden="true">03</div>
+  </div>
+
+  <div class="grid-2 fade-up">
+
+    <button class="faq-item" aria-expanded="false">
+      <div class="faq-question">
+        <h4>¿Cuánto tarda en responderse un ticket?</h4>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="faq-answer"><p>El tiempo de respuesta garantizado es de menos de 4 horas para incidentes de prioridad media y 1 hora para incidentes críticos. Los tickets de prioridad baja se atienden en 24 horas hábiles.</p></div>
+    </button>
+
+    <button class="faq-item" aria-expanded="false">
+      <div class="faq-question">
+        <h4>¿Ofrecen soporte remoto?</h4>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="faq-answer"><p>Sí. El 80% de los casos se resuelven de forma remota mediante herramientas de acceso seguro. Esto permite una resolución más rápida sin necesidad de desplazamiento físico.</p></div>
+    </button>
+
+    <button class="faq-item" aria-expanded="false">
+      <div class="faq-question">
+        <h4>¿Tienen planes de soporte mensuales?</h4>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="faq-answer"><p>Contamos con planes Basic, Pro y Enterprise con soporte ilimitado, SLA garantizado y técnico asignado. Contáctanos para una cotización personalizada.</p></div>
+    </button>
+
+    <button class="faq-item" aria-expanded="false">
+      <div class="faq-question">
+        <h4>¿Qué sistemas operativos soportan?</h4>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="faq-answer"><p>Trabajamos con Windows 10/11, macOS, Linux (Ubuntu, Debian, CentOS), equipos Dell, HP, Lenovo, Apple y servidores de las principales marcas, incluidos entornos virtualizados.</p></div>
+    </button>
+
+    <button class="faq-item" aria-expanded="false">
+      <div class="faq-question">
+        <h4>¿Puedo rastrear mi ticket?</h4>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="faq-answer"><p>Cada ticket genera un ID único. Recibirás actualizaciones por correo y podrás comunicarte directamente con el técnico asignado hasta la resolución del problema.</p></div>
+    </button>
+
+    <button class="faq-item" aria-expanded="false">
+      <div class="faq-question">
+        <h4>¿Garantizan la confidencialidad de mis datos?</h4>
+        <span class="faq-toggle" aria-hidden="true">+</span>
+      </div>
+      <div class="faq-answer"><p>Absolutamente. Cumplimos con la Ley Federal de Protección de Datos Personales. Toda sesión remota es grabada y auditada con tu consentimiento previo.</p></div>
+    </button>
+
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-brand">
+    <img src="assets/logo.png" alt="DevChino" class="footer-logo" />
+    <span class="footer-brand-name">Dev<span>Chino</span></span>
+  </div>
+
+  <div class="footer-info">
+    © 2025 DevChino · Tecnología sin Estrés<br>
+    Chilpancingo, Guerrero · México
+  </div>
+
+  <div class="footer-links">
+    <a href="#">LinkedIn</a>
+    <a href="#">WhatsApp</a>
+    <a href="#">Instagram</a>
+    <a href="pages/aviso.html">Aviso de Privacidad</a>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     MODAL — TICKET ENVIADO
+═══════════════════════════════════════════ -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+    <div class="modal-icon" aria-hidden="true">✅</div>
+    <h3 id="modal-title">¡Ticket Creado!</h3>
+    <p>Tu solicitud de soporte ha sido registrada exitosamente. Un técnico especializado se pondrá en contacto contigo en breve.</p>
+    <p>Guarda tu número de referencia:</p>
+    <div class="ticket-ref" id="ticketRef">DC-2025-XXXX</div>
+  </div>
+</div>
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+</body>
+</html>
